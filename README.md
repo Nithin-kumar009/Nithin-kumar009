@@ -32,27 +32,30 @@ Tools:
 * GitHub
 * VS Code
 
+Deployment:
+
+*vercel
+*render
+*netify
+
 📌 Projects :
 
 🔹 Truth Lens
 
 AI-powered web application that detects misinformation and AI-generated images on social media platforms.
 
-🔹 Ecommerce Frontend
-
-Responsive ecommerce user interface built using HTML, CSS, and JavaScript.
 
 🔹 Portfolio Website
 
 Personal developer portfolio showcasing projects, skills, and contact information.
 
-🔹 Task Manager App
+🔹 Task Manager App - flow_Track
 
-A productivity application for managing daily tasks with CRUD operations.
+A productivity application for managing daily tasks with CRUD operations. where you can add and complete ur daily tasks within the deadline and make your day productive
 
-🔹 Weather Application
+🔹 Expense_Tracker
 
-Weather forecasting app using API integration and responsive UI design.
+A tracking application that makes u aware of your daily expenses.
 
 🔹 Tic Tac Toe Game
 
